@@ -877,3 +877,28 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
   .hero-card { grid-template-columns: 1fr; }
   .hero-col-action { border-left: 0; padding-left: 0; }
 }
+
+/* ---------- Payment Information page ---------- */
+.pay-main {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 28px;
+  align-items: start;
+  background: var(--white);
+  border: 2px solid var(--mint-line);
+  border-top: 6px solid var(--green);
+  border-radius: var(--radius);
+  padding: 36px;
+  max-width: 760px;
+}
+.pay-text { min-width: 0; }
+.pay-text h2 { margin-bottom: 10px; }
+.pay-icon {
+  width: 72px; height: 72px; border-radius: 50%;
+  background: var(--mint); color: var(--green);
+  display: grid; place-items: center;
+}
+.pay-icon svg { width: 38px; height: 38px; }
+@media (max-width: 680px) {
+  .pay-main { grid-template-columns: 1fr; padding: 24px; gap: 14px; }
+}

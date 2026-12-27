@@ -11,6 +11,7 @@ Phone: **612-707-1770**
 | `services.html` | The **Our Services** page |
 | `about.html` | The **About Us** page |
 | `contact.html` | The **Contact Us** page with the quote request form |
+| `payment.html` | The **Payment Information** page (cash or check, collected after treatment) |
 | `styles.css` | The colors, text sizes and layout for every page |
 | `script.js` | Makes the quote form work and keeps the footer year current |
 | `images/` | Put your photos in this folder |
