@@ -860,3 +860,20 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 /* Discount code box on the quote form */
 .field input.short-input { max-width: 340px; text-transform: uppercase; letter-spacing: 0.04em; }
 .field input.short-input::placeholder { text-transform: none; letter-spacing: 0; }
+
+/* Top white box runs across the page: headline on the left, buttons on the right */
+.hero-card {
+  max-width: none;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 24px 48px;
+  align-items: center;
+}
+.hero-col-main, .hero-col-action { min-width: 0; }
+.hero-col-main .lead { margin-bottom: 0; }
+.hero-col-action { border-left: 1px solid var(--mint-line); padding-left: 40px; }
+.hero-col-action .btn-row { flex-direction: column; align-items: stretch; }
+@media (max-width: 900px) {
+  .hero-card { grid-template-columns: 1fr; }
+  .hero-col-action { border-left: 0; padding-left: 0; }
+}
