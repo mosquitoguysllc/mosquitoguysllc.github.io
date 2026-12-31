@@ -898,3 +898,6 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 @media (max-width: 680px) {
   .pay-main { grid-template-columns: 1fr; padding: 24px; gap: 14px; }
 }
+
+/* Tighter letter spacing on all text (-1.5px), chosen by the owner */
+body * { letter-spacing: -1.5px !important; }
